@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 3 — Original snippet</title>
+  
+</head>
+<body>
+<div class="promo">
+  <img src="/assets/hero.jpg">
+  <h1>Save 30% on dog essentials</h1>
+  <div class="cta" onclick="shopNow()">Shop Now</div>
+</div>
+<style>
+  .promo { width: 1200px; display: flex; }
+  img { width: 800px; height: 300px; }
+  .cta { color: #aaa; background: #fff; cursor: pointer; }
+  .cta:focus { outline: none; }
+</style>
+<script>
+  function shopNow() {
+    window.location.href = '/shop/dog';
+  }
+</script>
+</body>
+</html>

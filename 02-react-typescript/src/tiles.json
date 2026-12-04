@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Dog Food",
+    "image": "/assets/dog-food.jpg",
+    "alt": "Dog waiting as food is poured into a bowl",
+    "href": "https://www.petco.com/category/dog/dog-food",
+    "description": "Everyday nutrition"
+  },
+  {
+    "title": "Dog Treats",
+    "image": "/assets/dog-treats.jpg",
+    "alt": "Dog looking at a bone-shaped treat",
+    "href": "https://www.petco.com/category/dog/dog-treats",
+    "description": "Reward your best friend"
+  },
+  {
+    "title": "Dog Toys",
+    "image": "/assets/dog-toys.jpg",
+    "alt": "Dog running with a ball and rope toy",
+    "href": "https://www.petco.com/category/dog/dog-toys",
+    "description": "Make playtime count"
+  },
+  {
+    "title": "Dog Beds",
+    "image": "/assets/dog-beds.jpg",
+    "alt": "Dog relaxing in a rust-colored bed",
+    "href": "https://www.petco.com/category/dog/dog-beds",
+    "description": ""
+  }
+]

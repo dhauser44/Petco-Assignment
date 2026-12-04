@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 1 — Responsive content</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Build your promotional module here. -->
+<container>
+
+   <section class="promo-hero">
+    <picture class="promo-hero__picture">
+      <source media="(width < 600px)" srcset="/assets/hero-mobile.jpg" width="780" height="462">
+      <img class="promo-hero__image" src="/assets/hero.jpg" alt="" width="966" height="470">
+    </picture>
+    <div class="promo-hero__copy">
+      <h1>Big Savings For<br>Your Best Friend</h1>
+      <p>Free Shipping on Orders $35 and up</p>
+      <a class="promo-hero__cta" href="https://www.petco.com/category/top-deals/dog-deals">Shop Deals</a>
+    </div>
+  </section>
+
+
+  <section aria-labelledby="category-title">
+    <h1 id="category-title" class="second-title">Shop By Category</h1>
+    <div class="categories">
+      <div class="category-tile">
+        <a class="category-image-link" href="https://www.petco.com/category/top-deals/dog-deals" aria-label="Dog Food: Shop Now for dog deals">
+          <img src="/assets/dog-food.jpg" alt="">
+        </a>
+        <h3>Dog Food</h3>
+        <p class="category-cta"><a href="https://www.petco.com/category/top-deals/dog-deals" aria-label="Dog Food: Shop Now for dog deals">Shop Now</a></p>
+      </div>
+      <div class="category-tile">
+        <a class="category-image-link" href="https://www.petco.com/category/top-deals/clearance/dog-clearance" aria-label="Dog Treats: Shop Now for dog clearance">
+          <img src="/assets/dog-treats.jpg" alt="">
+        </a>
+        <h3>Dog Treats</h3>
+        <p class="category-cta"><a href="https://www.petco.com/category/top-deals/clearance/dog-clearance" aria-label="Dog Treats: Shop Now for dog clearance">Shop Now</a></p>
+      </div>
+      <div class="category-tile">
+        <a class="category-image-link" href="https://www.petco.com/category/holiday-shop/dog-holiday-shop" aria-label="Dog Toys: Shop Now at the dog holiday shop">
+          <img src="/assets/dog-toys.jpg" alt="">
+        </a>
+        <h3>Dog Toys</h3>
+        <p class="category-cta"><a href="https://www.petco.com/category/holiday-shop/dog-holiday-shop" aria-label="Dog Toys: Shop Now at the dog holiday shop">Shop Now</a></p>
+      </div>
+      <div class="category-tile">
+        <a class="category-image-link" href="https://www.petco.com/category/trending-shops/new-at-petco/new-at-petco-for-dogs" aria-label="Dog Beds: Shop Now for new dog products at Petco">
+          <img src="/assets/dog-beds.jpg" alt="">
+        </a>
+        <h3>Dog Beds</h3>
+        <p class="category-cta"><a href="https://www.petco.com/category/trending-shops/new-at-petco/new-at-petco-for-dogs" aria-label="Dog Beds: Shop Now for new dog products at Petco">Shop Now</a></p>
+      </div>
+    </div>
+  </section>
+
+
+</container>
+ 
+
+</body>
+</html>
